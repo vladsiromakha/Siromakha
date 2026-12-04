@@ -1,3 +1,3 @@
 # Siromakha
-my super repository
+module tasks
 Variant 5
